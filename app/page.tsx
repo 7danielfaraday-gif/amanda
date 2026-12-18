@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import ExperienceEnhancer from "./components/ExperienceEnhancer";
 import GoogleReviews from "./components/GoogleReviews";
-import PromotionBanner from "./components/PromotionBanner";
 
 export const metadata: Metadata = {
   title: "Amanda Bergamasco | Massoterapia",
@@ -119,8 +118,6 @@ export default function Home() {
           Agendar horário <span aria-hidden="true">↗</span>
         </a>
       </header>
-
-      <PromotionBanner />
 
       <section className="hero" id="inicio">
         <div className="hero-overlay" />
